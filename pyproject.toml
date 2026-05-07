@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pizza-ordering-system"
+version = "1.0.0"
+description = "A localized, secure pizza ordering system by Zachary"
+readme = "README.md"
+requires-python = ">=3.6"
+authors = [
+    { name = "Zachary" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: Django",
+]
+dependencies = [
+    "Django==2.2.7",
+    "django-tinymce4-lite==1.7.5",
+    "jsmin",
+    "pytz==2019.3",
+    "sqlparse==0.3.0",
+    "Pillow",
+]
+
+[project.scripts]
+start = "python pizza_server.py runserver"
